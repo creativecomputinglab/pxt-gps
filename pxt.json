@@ -1,0 +1,20 @@
+{
+    "name": "grove-gps",
+    "version": "0.1.0",
+    "description": "Grove-GPS (Seeed Studio) für den Calliope mini: Position, Höhe, Geschwindigkeit, Uhrzeit",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "README.md",
+        "gps.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "supportedTargets": [
+        "calliopemini"
+    ],
+    "public": true
+}
